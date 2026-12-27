@@ -1,7 +1,7 @@
 url: https://health-products.canada.ca/mdel-leim/
-status: down
-code: 500
-responseTime: 7770
-lastUpdated: 2026-12-27T02:10:21.241Z
+status: up
+code: 200
+responseTime: 421
+lastUpdated: 2026-12-27T08:26:20.252Z
 startTime: 2022-08-11T21:04:04.000Z
 generator: Upptime <https://github.com/upptime/upptime>
